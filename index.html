@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcelo Benitez | Personal Trainer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #f6ff00;
+            --bg: #121212;
+            --card: #1f1f1f;
+            --text: #f0f0f0;
+            --wpp: #25d366;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Poppins, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-group img {
+            width: 55px;
+        }
+
+        .logo-text {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        nav ul { display: flex; gap: 20px; list-style: none; }
+        nav a:hover { color: var(--primary); }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: #1c1c1c;
+            border-bottom: 1px solid #333;
+        }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 15px; }
+        .hero span { color: var(--primary); }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: var(--primary);
+            color: #000;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 700;
+        }
+
+        .sobre {
+            padding: 60px 5%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .sobre-img {
+            flex: 1;
+            min-width: 280px;
+            background: #333;
+            border: 2px solid var(--primary);
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            overflow: hidden;
+            padding-bottom: 10px;
+        }
+
+        /* 🔥 Marcelo menor */
+        .sobre-img img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .sobre-img audio {
+            width: 90%;
+            margin-top: 10px;
+        }
+
+        /* 🔥 Imagens dos alunos MAIORES */
+        .extra-imgs {
+            margin-top: 15px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            padding-bottom: 10px;
+        }
+
+        .extra-imgs img {
+            width: 32%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid var(--primary);
+        }
+
+        .sobre-text { flex: 1; min-width: 280px; }
+
+        .planos {
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 25px;
+            border-radius: 10px;
+            width: 300px;
+            border: 1px solid #333;
+        }
+
+        .price { margin: 15px 0; font-size: 2rem; color: var(--primary); }
+        .features { text-align: left; margin-bottom: 20px; }
+        .features li::before { content: "✔ "; color: var(--primary); }
+
+        .btn-wpp {
+            display: block;
+            padding: 12px;
+            text-align: center;
+            background: var(--wpp);
+            color: #fff;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #777;
+            border-top: 1px solid #333;
+            margin-top: 40px;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            background: #121212;
+            border: 3px solid #ccff00;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 12px #ccff00;
+            transition: 0.3s;
+            z-index: 999;
+        }
+
+        .whatsapp-float img {
+            width: 34px;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.15);
+            box-shadow: 0 0 20px #ccff00;
+        }
+
+        @media(max-width: 768px) {
+            .hero h1 { font-size: 1.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-group">
+        <img src="MARCELO-LOGO.png" alt="Logo Marcelo">
+        <div class="logo-text">Marcelo Benitez</div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#planos">Consultorias</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Transforme seu corpo com <br><span>Estratégia e Experiência</span></h1>
+    <p>Personal Trainer com mais de 10 anos de resultados reais.</p>
+    <a href="#planos" class="btn">COMEÇAR AGORA</a>
+</section>
+
+<section id="sobre" class="sobre">
+    
+    <div class="sobre-img">
+        <img src="Marcelo 2.jpg" alt="Foto Marcelo">
+
+        <audio controls>
+            <source src="depoimento.wav" type="audio/wav">
+            Seu navegador não suporta áudio.
+        </audio>
+
+        <h3 style="margin-top:15px; color:var(--primary); font-size:1.4rem;">Nossos alunos</h3>
+
+        <div class="extra-imgs">
+            <img src="evolução 2.jfif" alt="Imagem extra 1">
+            <img src="evolução 4.png" alt="Imagem extra 2">
+            <img src="veia.png" alt="Imagem extra 3">
+        </div>
+    </div>
+
+    <div class="sobre-text">
+        <h2>Quem sou eu?</h2>
+        <p>Tenho 35 anos, e mais de uma década de experiência e centenas de alunos transformados.</p>
+        <p>Atuo presencialmente na SmartFit e também com consultorias personalizadas no digital.</p>
+    </div>
+</section>
+
+<section id="planos" class="planos">
+    <h2>Consultorias</h2>
+
+    <div class="cards">
+        
+        <div class="card">
+            <h3>Consultoria Online</h3>
+            <p>Treine onde quiser com acompanhamento direto.</p>
+            <div class="price">R$ 100/mês</div>
+            <ul class="features">
+                <li>Treinos no app</li>
+                <li>Ajustes semanais</li>
+                <li>Feedbacks</li>
+                <li>Suporte diário</li>
+            </ul>
+            <a class="btn-wpp" target="_blank"
+               href="https://wa.me/5541999999999?text=Tenho%20interesse%20na%20consultoria%20online.">
+               QUERO ESTE PLANO
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Consultoria Presencial</h3>
+            <p>Aulas em Curitiba com acompanhamento técnico.</p>
+            <div class="price">R$ 50/aula</div>
+            <ul class="features">
+                <li>Treino lado a lado</li>
+                <li>Técnica perfeita</li>
+                <li>Plano alimentar básico</li>
+            </ul>
+            <a class="btn-wpp" target="_blank"
+               href="https://wa.me/5541999999999?text=Quero%20agendar%20uma%20aula.">
+               AGENDAR AULA
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2024 Marcelo Benitez Personal Trainer</p>
+    <p>Curitiba - PR</p>
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/554199999999999?text=Olá%20Marcelo!%20Quero%20saber%20mais%20sobre%20os%20treinos."
+   target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+</html>
